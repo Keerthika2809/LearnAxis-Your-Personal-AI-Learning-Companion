@@ -1,73 +1,121 @@
-# Welcome to your Lovable project
+# 🎓 LearnAxis – Your Personal AI Learning Companion
 
-## Project info
+LearnAxis is an AI-powered personalized learning platform that helps learners create structured roadmaps, generate quizzes, and receive AI-assisted guidance based on their learning goals.
 
-**URL**: https://lovable.dev/projects/96779d93-60d7-4dae-a182-348c5dca6b57
+## 🚀 Live Demo
 
-## How can I edit this code?
+🔗 https://learn-axis-your-personal-ai-learnin.vercel.app/
 
-There are several ways of editing your application.
+---
 
-**Use Lovable**
+## ✨ Features
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/96779d93-60d7-4dae-a182-348c5dca6b57) and start prompting.
+- 🤖 AI-powered personalized learning roadmap generation
+- 📝 AI-generated quizzes for self-assessment
+- 🔐 Secure user authentication using Supabase
+- 📈 Progress tracking dashboard
+- 💬 Interactive AI learning assistant powered by Gemini
+- 📱 Responsive and modern user interface
 
-Changes made via Lovable will be committed automatically to this repo.
+---
 
-**Use your preferred IDE**
+## 🛠️ Tech Stack
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+### Frontend
+- React.js
+- TypeScript
+- Vite
+- Tailwind CSS
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+### Backend & Database
+- Supabase
 
-Follow these steps:
+### AI Integration
+- Google Gemini API
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+### Deployment
+- Vercel
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+---
 
-# Step 3: Install the necessary dependencies.
-npm i
+## 📂 Project Structure
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+```
+src/
+├── components/
+├── pages/
+├── hooks/
+├── services/
+├── lib/
+├── integrations/
+└── App.tsx
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Keerthika2809/LearnAxis-Your-Personal-AI-Learning-Companion.git
+```
+
+Move into the project:
+
+```bash
+cd LearnAxis-Your-Personal-AI-Learning-Companion
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Create a `.env` file and add:
+
+```env
+VITE_GEMINI_API_KEY=YOUR_GEMINI_API_KEY
+VITE_SUPABASE_URL=YOUR_SUPABASE_URL
+VITE_SUPABASE_PUBLISHABLE_KEY=YOUR_SUPABASE_PUBLISHABLE_KEY
+VITE_SUPABASE_PROJECT_ID=YOUR_SUPABASE_PROJECT_ID
+```
+
+Run locally:
+
+```bash
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+---
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## 📸 Screenshots
 
-**Use GitHub Codespaces**
+_Add screenshots of your application here._
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+---
 
-## What technologies are used for this project?
+## 🌟 Future Enhancements
 
-This project is built with:
+- Personalized course recommendations
+- AI study planner
+- PDF notes generation
+- Achievement badges
+- Learning analytics dashboard
+- Multi-language support
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+---
 
-## How can I deploy this project?
+## 👩‍💻 Developer
 
-Simply open [Lovable](https://lovable.dev/projects/96779d93-60d7-4dae-a182-348c5dca6b57) and click on Share -> Publish.
+**Keerthika S**
 
-## Can I connect a custom domain to my Lovable project?
+- GitHub: https://github.com/Keerthika2809
+- LinkedIn: *(Add your LinkedIn profile here)*
 
-Yes, you can!
+---
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+## 📄 License
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+This project is licensed under the MIT License.
