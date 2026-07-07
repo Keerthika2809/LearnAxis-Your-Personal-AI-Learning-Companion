@@ -87,15 +87,6 @@ Run locally:
 ```bash
 npm run dev
 ```
-
----
-
-## 📸 Screenshots
-
-_Add screenshots of your application here._
-
----
-
 ## 🌟 Future Enhancements
 
 - Personalized course recommendations
@@ -112,8 +103,6 @@ _Add screenshots of your application here._
 **Keerthika S**
 
 - GitHub: https://github.com/Keerthika2809
-- LinkedIn: *(Add your LinkedIn profile here)*
-
 ---
 
 ## 📄 License
